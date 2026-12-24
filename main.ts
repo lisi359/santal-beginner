@@ -2,10 +2,10 @@
 // characters, grams for a 100 gram batch, judged on buildable
 // proportions, beginner-friendly steps and the safety warning.
 // Fifteen grams of concentrate in 85 g of alcohol is a forgiving
-// strength for a first blend: strong enough to read as dry sandal-
-// wood and leather, weak enough that a heavy hand with the
-// cardamom will not ruin the bottle. 815/1000 characters; the
-// nine weights sum to exactly 100 g, alcohol included.
+// strength for a first blend: strong enough to read as dry
+// sandalwood and leather, weak enough that a heavy hand with the
+// cardamom will not ruin the bottle. The nine weights sum to
+// exactly 100 g, alcohol included; text is 815/1000 characters.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 

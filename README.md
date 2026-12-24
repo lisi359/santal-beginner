@@ -6,4 +6,4 @@
 
 Entry for [Santal 33 at the Kitchen Table: A Beginner's Perfume Recipe](https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce).
 
-A beginner DIY perfume recipe inspired by Santal 33's public notes, grams for a 100 g batch, simple mixing and maceration steps, curing time and a patch-test warning (815/1000 characters). `main.ts` validates the notes and that the weights total 100 g, then writes `/output/entry.txt`. Run with `node main.ts`.
+100 gram batch, forgiving strength: a beginner DIY perfume inspired by Santal 33's public notes, grams that total exactly 100 g including alcohol, simple mixing, 14-day maceration plus curing, and a patch-test warning (815/1000 characters). `main.ts` validates the notes and total, then writes `/output/entry.txt`. Run with `node main.ts`.
